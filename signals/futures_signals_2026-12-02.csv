@@ -1,0 +1,10 @@
+ticker,name,category,direction,signal,score,last_close,last_date,target_price,target_date,macd_kind,macd_passed,macd_failed_rules,macd_strength,three_push_hit,three_push_quality,pda_hit,pda_quality,pda_timeframe,pda_zone_low,pda_zone_high,notes
+HG=F,Copper,Metals,bottom,LONG,1.5,5.656,2026-12-02,5.305,2026-11-25,miss,2/5,"R2,R3,R4",,True,0.824,True,OB,W,5.21,5.4385,3-push bottom 6.46→6.36→5.30 bounce 72%/77% | Weekly OB [5.21-5.44] | LONG: entry $5.30 stop $5.16 target $6.83 R:R 10.4
+CL=F,Crude Oil WTI,Energy,bottom,LONG,1.0,86.78,2026-12-02,79.87,2026-11-23,miss,1/5,"R1,R2,R3,R4",,False,,True,OB+FVG,W,79.62,86.57,Weekly OB+FVG [79.62-86.57]
+NG=F,Natural Gas,Energy,top,SHORT,1.0,3.497,2026-12-02,3.553,2026-12-02,miss,2/5,"R2,R3,R4",,False,,True,OB+FVG,W,3.38,5.65,Weekly OB+FVG [3.38-5.65]
+ZL=F,Soybean Oil,Grains,bottom,LONG,1.0,60.01,2026-12-02,57.35,2026-11-25,miss,1/5,"R1,R2,R3,R4",,True,0.588,False,,,,,3-push bottom 68.42→66.39→57.35 bounce 72%/65%
+ALI=F,Aluminum,Metals,top,SHORT,1.0,2845.75,2026-12-02,3332.25,2026-10-29,miss,1/5,"R1,R2,R3,R4",,False,,True,OB+FVG,W,3222.0,3332.25,Weekly OB+FVG [3222.00-3332.25]
+GC=F,Gold,Metals,bottom,LONG,1.0,3675.5,2026-12-02,3425.2,2026-11-25,miss,2/5,"R2,R3,R4",,False,,True,OB+FVG,W,3375.5,3466.3,Weekly OB+FVG [3375.50-3466.30]
+PA=F,Palladium,Metals,top,SHORT,1.0,968.5,2026-12-02,974.5,2026-12-02,miss,1/5,"R1,R2,R3,R4",,False,,True,OB+FVG,W,930.0,1041.0,Weekly OB+FVG [930.00-1041.00]
+CT=F,Cotton #2,Softs,bottom,LONG,1.0,88.33,2026-12-02,74.89,2026-11-18,miss,1/5,"R1,R2,R3,R4",,False,,True,OB+FVG,W,70.66,76.35,Weekly OB+FVG [70.66-76.35]
+KC=F,Coffee,Softs,bottom,LONG,1.0,265.45,2026-12-02,263.4,2026-12-02,miss,2/5,"R2,R3,R4",,False,,True,OB+FVG,W,243.3,269.4,Weekly OB+FVG [243.30-269.40]
