@@ -1,0 +1,8 @@
+ticker,name,category,direction,signal,score,last_close,last_date,target_price,target_date,macd_kind,macd_passed,macd_failed_rules,macd_strength,three_push_hit,three_push_quality,pda_hit,pda_quality,pda_timeframe,pda_zone_low,pda_zone_high,notes
+CL=F,Crude Oil WTI,Energy,bottom,LONG,1.5,77.2,2026-12-11,75.68,2026-12-11,miss,2/5,"R2,R3,R4",,True,0.078,True,FVG,W,67.83,76.73,3-push bottom 83.88→79.87→75.68 bounce 61%/89% | Weekly FVG [67.83-76.73] | LONG: entry $75.68 stop $67.15 target $92.53 R:R 2.0
+6E=F,Euro FX,Currency,bottom,LONG,1.0,1.0783,2026-12-11,1.0755,2026-12-10,miss,3/5,"R2,R3",,False,,True,OB+FVG,W,1.0743,1.087,Weekly OB+FVG [1.07-1.09]
+6M=F,Mexican Peso,Currency,bottom,LONG,1.0,0.0503,2026-12-11,0.0499,2026-12-10,miss,3/5,"R2,R4",,False,,True,OB+FVG,W,0.0487,0.0503,Weekly OB+FVG [0.05-0.05]
+GC=F,Gold,Metals,bottom,LONG,1.0,3743.7,2026-12-11,3425.2,2026-11-25,miss,2/5,"R2,R3,R4",,False,,True,OB+FVG,W,3375.5,3466.3,Weekly OB+FVG [3375.50-3466.30]
+PA=F,Palladium,Metals,top,SHORT,1.0,898.8,2026-12-11,966.0,2026-12-02,miss,1/5,"R1,R2,R3,R4",,False,,True,OB+FVG,W,930.0,1041.0,Weekly OB+FVG [930.00-1041.00]
+CT=F,Cotton #2,Softs,bottom,LONG,1.0,92.39,2026-12-11,74.89,2026-11-18,miss,1/5,"R1,R2,R3,R4",,False,,True,OB+FVG,W,70.66,76.35,Weekly OB+FVG [70.66-76.35]
+KC=F,Coffee,Softs,bottom,LONG,1.0,277.2,2026-12-11,267.25,2026-12-01,miss,1/5,"R1,R2,R3,R4",,False,,True,OB+FVG,W,243.3,269.4,Weekly OB+FVG [243.30-269.40]
